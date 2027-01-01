@@ -20,6 +20,14 @@
       <link>https://darianpiro.github.io/dailythrive/</link>
     </image>
     <item>
+      <title>Friday, January 1st, 2027</title>
+      <description>Personal daily greeting for the Daily Thrive playlist. Friday, January 1st, 2027</description>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 GMT</pubDate>
+      <enclosure url="https://darianpiro.github.io/dailythrive/audio/2027-01-01.mp3" length="114944" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-thrive-2027-01-01</guid>
+      <itunes:duration>30</itunes:duration>
+    </item>
+    <item>
       <title>Thursday, December 31st, 2026</title>
       <description>Personal daily greeting for the Daily Thrive playlist. Thursday, December 31st, 2026</description>
       <pubDate>Thu, 31 Dec 2026 06:00:00 GMT</pubDate>
@@ -121,14 +129,6 @@
       <pubDate>Sat, 19 Dec 2026 06:00:00 GMT</pubDate>
       <enclosure url="https://darianpiro.github.io/dailythrive/audio/2026-12-19.mp3" length="108064" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-thrive-2026-12-19</guid>
-      <itunes:duration>30</itunes:duration>
-    </item>
-    <item>
-      <title>Friday, December 18th, 2026</title>
-      <description>Personal daily greeting for the Daily Thrive playlist. Friday, December 18th, 2026</description>
-      <pubDate>Fri, 18 Dec 2026 06:00:00 GMT</pubDate>
-      <enclosure url="https://darianpiro.github.io/dailythrive/audio/2026-12-18.mp3" length="107735" type="audio/mpeg"/>
-      <guid isPermaLink="false">daily-thrive-2026-12-18</guid>
       <itunes:duration>30</itunes:duration>
     </item>
   </channel>
